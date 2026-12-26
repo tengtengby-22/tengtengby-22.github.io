@@ -385,7 +385,7 @@ function renderIntro(){
           <div class="field" style="margin-bottom:0">
             <label>品类</label>
             <div class="chips">
-              ${"包袋","外套","珠宝","其他"}.map(c => `<button type="button" class="chip ${p.category===c?"on":""}" onclick="setCategory('${c}')">${c}</button>`).join("")}
+              ${["包袋","外套","珠宝","其他"].map(c => `<button type="button" class="chip ${p.category===c?"on":""}" onclick="setCategory('${c}')">${c}</button>`).join("")}
             </div>
           </div>
         </div>
